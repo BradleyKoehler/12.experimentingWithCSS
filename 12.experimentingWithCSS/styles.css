@@ -1,0 +1,25 @@
+/* Full-page background image styling with upper part focus */
+.full-page-image {
+    background-image: url('images/IMG_6409.JPG'); /* Path to the image */
+    background-size: cover; /* Ensure the image covers the entire screen */
+    background-position: top; /* Show more of the upper part of the image */
+    background-repeat: no-repeat; /* Prevent the image from repeating */
+    height: 163vh; /* Full viewport height */
+    width: 50vw; /* Full viewport width */
+    position: relative;
+    margin-top: 50px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+    margin-left: 298px;
+}
+
+/* Overlay text box styling */
+.overlay-text {
+    position: absolute;
+    font-size: 40px;
+    background-color: #FFA9AA;
+    margin-left: 144px;
+    margin-bottom: 134px;
+    margin-right: auto;
+    margin-top: auto;
+}
